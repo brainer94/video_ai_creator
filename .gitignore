@@ -105,6 +105,8 @@ history_fetch/
 prompt_planning/
 backup_production/
 .prompt_migration_backups/
+fansly_production/
+fansly_production.zip
 production_helper/
 outputs/
 output-music/
